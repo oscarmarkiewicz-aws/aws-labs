@@ -1,0 +1,7 @@
+*.pem
+*.ppk
+.env
+*.tfstate*
+.terraform/
+*.tfvars
+.obsidian/

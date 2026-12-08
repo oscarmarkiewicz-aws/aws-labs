@@ -1,0 +1,7 @@
+{
+  "name": "lab095-app",
+  "version": "3.0.0",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
