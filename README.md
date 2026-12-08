@@ -1,6 +1,6 @@
 # AWS Hands-On Labs
 
-I'm a full-stack developer (PHP, Drupal, JS/TS) moving into cloud and DevOps engineering. These are the hands-on labs I built and documented while preparing for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam.
+These are hands-on labs I built and documented while preparing for the **AWS Certified Solutions Architect – Associate (SAA-C03)** exam.
 
 Each lab folder has a `README.md` with the goal, click-by-click (or CLI) steps, screenshots, notes on what I learned, and a cleanup checklist.
 
